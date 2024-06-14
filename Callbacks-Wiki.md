@@ -1,7 +1,7 @@
-### Callback when a Chat GPT is done
+### Callback called when Chat Bot responded
 
-`forward OnGPTResponse(prompt[], response[], playerid)`
+`forward OnChatBotResponse(prompt[], response[], playerid)`
 > ### Parameters:
-> * **prompt** is the response from Chat GPT.
-> * **response** is the response from Chat GPT.
-> * **playerid** is the playerid of who requested GPT.
+> * **prompt** is the request from the player.
+> * **response** is the response from Chat Bot.
+> * **playerid** is the playerid who requested Chat Bot.
