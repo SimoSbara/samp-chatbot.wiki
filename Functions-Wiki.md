@@ -1,12 +1,21 @@
-### Request To Chat GPT
+### Request To Chat Bot
 
-`native RequestToGPT(const prompt[], playerid)`
+`native RequestToChatBot(const prompt[], playerid)`
 > ### Parameters:
 > * **prompt** is the input prompt from the player.
-> * **playerid** is the playerid of who is requesting GPT.**
+> * **playerid** is the playerid of who is requesting to ChatBot.
 > ### Return Value:
 > * returns 0 on success.
 > * returns 1 on fail if prompt is empty.
+
+### Select Chat Bot
+
+`native SelectChatBot(type)`
+> ### Parameters:
+> * **type** is choosing which bot use: 0 - GPT, 1 - Gemini, 2 - LLAMA.
+> ### Return Value:
+> * returns 0 on success.
+> * returns 1 on fail if type is out of range.
 
 ### Set API Key
 
@@ -25,3 +34,12 @@
 > ### Return Value:
 > * returns 0 on success.
 > * returns 1 on fail if system prompt is empty.
+
+### Set Model
+
+`native SetModel(const model[])`
+> ### Parameters:
+> * **model** is the model string provided from API Documentation of each Chat Bot Provider.
+> ### Return Value:
+> * returns 0 on success.
+> * returns 1 on fail if model is empty.
