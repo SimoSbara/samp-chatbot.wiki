@@ -21,7 +21,7 @@
 
 `native SetAPIKey(const apiKey[])`
 > ### Parameters:
-> * **apiKey** is the personal API KEY for accessing GPT API.
+> * **apiKey** is the personal API KEY for accessing Chat Bot API.
 > ### Return Value:
 > * returns 0 on success.
 > * returns 1 on fail if apiKey is empty.
@@ -30,7 +30,7 @@
 
 `native SetSystemPrompt(const systemPrompt[])`
 > ### Parameters:
-> * **systemPrompt** is the system prompt used for contextualize Chat GPT to your purpose.
+> * **systemPrompt** is the system prompt used for contextualize Chat Bot to your purpose.
 > ### Return Value:
 > * returns 0 on success.
 > * returns 1 on fail if system prompt is empty.
