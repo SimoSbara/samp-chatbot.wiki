@@ -5,8 +5,8 @@
 > * **prompt** is the input prompt from the player.
 > * **playerid** is the playerid of who is requesting to ChatBot.
 > ### Return Value:
-> * returns 0 on success.
-> * returns 1 on fail if prompt is empty.
+> * returns 1 on success.
+> * returns 0 on fail if prompt is empty.
 
 ### Select Chat Bot
 
@@ -14,8 +14,8 @@
 > ### Parameters:
 > * **type** is choosing which bot use: 0 - GPT, 1 - Gemini, 2 - LLAMA.
 > ### Return Value:
-> * returns 0 on success.
-> * returns 1 on fail if type is out of range.
+> * returns 1 on success.
+> * returns 0 on fail if type is out of range.
 
 ### Set API Key
 
@@ -23,17 +23,16 @@
 > ### Parameters:
 > * **apiKey** is the personal API KEY for accessing Chat Bot API.
 > ### Return Value:
-> * returns 0 on success.
-> * returns 1 on fail if apiKey is empty.
+> * returns 1 on success.
+> * returns 0 on fail if apiKey is empty.
 
 ### Set System Prompt
 
 `native SetSystemPrompt(const systemPrompt[])`
 > ### Parameters:
-> * **systemPrompt** is the system prompt used for contextualize Chat Bot to your purpose.
+> * **systemPrompt** is the system prompt used for contextualize Chat Bot to your purpose. It can be empty for disabling system prompt.
 > ### Return Value:
-> * returns 0 on success.
-> * returns 1 on fail if system prompt is empty.
+> * always returns 1.
 
 ### Set Model
 
@@ -41,5 +40,5 @@
 > ### Parameters:
 > * **model** is the model string provided from API Documentation of each Chat Bot Provider.
 > ### Return Value:
-> * returns 0 on success.
-> * returns 1 on fail if model is empty.
+> * returns 1 on success.
+> * returns 0 on fail if model is empty.
