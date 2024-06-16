@@ -12,7 +12,7 @@
 
 `native SelectChatBot(type)`
 > ### Parameters:
-> * **type** is choosing which bot use: 0 - GPT, 1 - Gemini, 2 - LLAMA.
+> * **type** is choosing which bot use: 0 - CHAT_GPT, 1 - GEMINI_AI, 2 - LLAMA.
 > ### Return Value:
 > * returns 1 on success.
 > * returns 0 on fail if type is out of range.
