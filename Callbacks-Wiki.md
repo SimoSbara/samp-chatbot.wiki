@@ -1,7 +1,7 @@
 ### Callback called when Chat Bot responded
 
-`forward OnChatBotResponse(prompt[], response[], playerid)`
+`forward OnChatBotResponse(prompt[], response[], id)`
 > ### Parameters:
 > * **prompt** is the request from the player.
 > * **response** is the response from Chat Bot.
-> * **playerid** is the playerid who requested Chat Bot.
+> * **id** is the id for the associated request to Chat Bot.
