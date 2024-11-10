@@ -1,9 +1,9 @@
 ### Request To Chat Bot
 
-`native RequestToChatBot(const prompt[], playerid)`
+`native RequestToChatBot(const prompt[], id)`
 > ### Parameters:
 > * **prompt** is the input prompt from the player.
-> * **playerid** is the playerid of who is requesting to ChatBot.
+> * **id** is the associated ID of the request to ChatBot.
 > ### Return Value:
 > * returns 1 on success.
 > * returns 0 on fail if prompt is empty.
