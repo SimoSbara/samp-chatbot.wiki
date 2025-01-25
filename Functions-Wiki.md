@@ -8,6 +8,18 @@
 > * returns 1 on success.
 > * returns 0 on fail if prompt is empty.
 
+### Clear Memory (Chat History)
+
+`native ClearMemory(id)`
+> ### Parameters:
+> * **id** is the associated ID of the conversation of the ChatBot.
+> ### Return Value:
+> * returns 1 on success.
+> * returns 0 on fail if the conversation doesn't exists.
+> ### Remarks
+> Each new conversation is created by sending the first prompt, the chat history is automatically updated internally.
+
+
 ### Select Chat Bot
 
 `native SelectChatBot(type)`
