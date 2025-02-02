@@ -8,6 +8,19 @@
 > * returns 1 on success.
 > * returns 0 on fail if prompt is empty.
 
+### Set Characters Encoding
+
+`native SetChatBotEncoding(encoding)`
+> ### Parameters:
+> * **encoding** is the encoding used in the pawn source code: 0 - W1252 (Windows-1252), 2 - (GB2312), 3 - W1251 (Windows-1251).
+> ### Return Value:
+> * returns 1 on success.
+> * returns 0 on invalid encoding parameter.
+> ### Remarks
+> The default encoding is W1252.
+> The text is internally converted to UTF-8 from the desired encoding and then reconverted back for ingame correct visualization!
+> **This function must be used before setting everything else!**
+
 ### Clear Memory (Chat History)
 
 `native ClearMemory(id)`
@@ -24,7 +37,7 @@
 
 `native SelectChatBot(type)`
 > ### Parameters:
-> * **type** is choosing which bot use: 0 - CHAT_GPT, 1 - GEMINI_AI, 2 - LLAMA.
+> * **type** is the API choice for the chatbot: 0 - CHAT_GPT, 1 - GEMINI_AI, 2 - LLAMA, 3 - DOUBAO.
 > ### Return Value:
 > * returns 1 on success.
 > * returns 0 on fail if type is out of range.
